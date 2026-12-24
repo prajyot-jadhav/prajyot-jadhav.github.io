@@ -8,4 +8,5 @@ author: 'Prajyot Jadhav'
 authors: 'Simon Idoko, <strong>Prajyot Jadhav</strong>, Arun Kumar Singh'
 venue: 'Accepted in <strong>IEEE Transactions on Automation Science and Engineering (T-ASE)</strong> and to be presented at <strong>International Conference on Robotics and Automation (ICRA)</strong> 2027<br>Presented at the <strong>Frontiers of Optimization for Robotics</strong> workshop at ICRA 2026'
 paper: https://ieeexplore.ieee.org/document/11536043
+youtube: https://youtu.be/uvVNoxWK2jw
 ---
