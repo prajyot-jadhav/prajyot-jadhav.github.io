@@ -94,7 +94,7 @@
             <article class="rt-item">
               <h3>{{ post.title }}</h3>
               {{ post.excerpt }}
-              <div class="rt-links">{% if post.arxiv %}<a class="rt-link" href="{{ post.arxiv }}" target="_blank" rel="noopener">arxiv</a>{% endif %}{% if post.paper %}<a class="rt-link" href="{{ post.paper }}" target="_blank" rel="noopener">paper</a>{% endif %}{% if post.pdf %}<a class="rt-link" href="{{ post.pdf }}" target="_blank" rel="noopener">pdf</a>{% endif %}{% if post.video %}<a class="rt-link" href="{{ post.video }}" target="_blank" rel="noopener">video</a>{% endif %}{% if post.code %}<a class="rt-link" href="{{ post.code }}" target="_blank" rel="noopener">code</a>{% endif %}{% if post.poster %}<a class="rt-link" href="{{ post.poster }}" target="_blank" rel="noopener">poster</a>{% endif %}{% if post.slides %}<a class="rt-link" href="{{ post.slides }}" target="_blank" rel="noopener">slides</a>{% endif %}{% if post.website %}<a class="rt-link" href="{{ post.website }}" target="_blank" rel="noopener">website</a>{% endif %}{% if post.youtube %}<a class="rt-link" href="{{ post.youtube }}" target="_blank" rel="noopener">video</a>{% endif %}</div>
+              <div class="rt-links">{% if post.arxiv %}<a class="rt-link" href="{{ post.arxiv }}" target="_blank" rel="noopener">arxiv</a>{% endif %}{% if post.paper %}<a class="rt-link" href="{{ post.paper }}" target="_blank" rel="noopener">paper</a>{% endif %}{% if post.pdf %}<a class="rt-link" href="{{ post.pdf }}" target="_blank" rel="noopener">pdf</a>{% endif %}{% if post.video %}<a class="rt-link" href="{{ post.video }}" target="_blank" rel="noopener">video</a>{% endif %}{% if post.code %}<a class="rt-link" href="{{ post.code }}" target="_blank" rel="noopener">code</a>{% endif %}{% if post.poster %}<a class="rt-link" href="{{ post.poster }}" target="_blank" rel="noopener">poster</a>{% endif %}{% if post.slides %}<a class="rt-link" href="{{ post.slides }}" target="_blank" rel="noopener">slides</a>{% endif %}{% if post.gsoc %}<a class="rt-link" href="{{ post.gsoc }}" target="_blank" rel="noopener">GSoC page</a>{% endif %}{% if post.report %}<a class="rt-link" href="{{ post.report }}" target="_blank" rel="noopener">report</a>{% endif %}{% if post.website %}<a class="rt-link" href="{{ post.website }}" target="_blank" rel="noopener">website</a>{% endif %}{% if post.youtube %}<a class="rt-link" href="{{ post.youtube }}" target="_blank" rel="noopener">video</a>{% endif %}</div>
             </article>
             {% endif %}{% endfor %}
           </div>
@@ -548,6 +548,12 @@
               <h3>{{post.title}}</h3>
 
               <br>
+              {% if post.gsoc %}
+              <a href="{{post.gsoc}}">GSoC page</a> /
+              {% endif %}
+              {% if post.report %}
+              <a href="{{post.report}}">report</a> /
+              {% endif %}
               {% if post.website %}
               <a href="{{post.website}}">website</a> /
               {% endif %}
